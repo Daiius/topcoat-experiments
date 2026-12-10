@@ -2,7 +2,7 @@
   "name": "storefront-nextjs",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "pnpm@11.24.0",
+  "packageManager": "pnpm@12.15.0",
   "scripts": {
     "copy-data": "node scripts/copy-data.mjs",
     "predev": "node scripts/copy-data.mjs",
