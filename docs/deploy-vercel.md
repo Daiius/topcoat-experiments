@@ -66,7 +66,7 @@ setup は次のことを行う。どの処理も、設定済みの部分は飛�
 - Next.js の framework を `nextjs`、Root Directory を `nextjs`、ビルドコマンドを `pnpm run copy-data && pnpm run build` にする。
 - Next.js の「Root Directory の外のソースを含める」設定を true にする（API の `sourceFilesOutsideRootDirectory`）。
   ビルド前のコピーで `../data` を読むため。
-- Next.js に `ENABLE_EXPERIMENTAL_COREPACK=1` を設定する。`package.json` の `packageManager`（pnpm 11.24.0）を Vercel に使わせるため。
+- Next.js に `ENABLE_EXPERIMENTAL_COREPACK=1` を設定する。`package.json` の `packageManager`（pnpm 12.15.0）を Vercel に使わせるため。
 - 組織 ID とプロジェクト ID を `deploy/projects.env` に書く（gitignore 済み）。
 
 ### 3. デプロイする
